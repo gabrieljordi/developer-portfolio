@@ -28,6 +28,10 @@
   margin: 56px auto 0;
 }
 
+#grid-projects a {
+  text-decoration: none;
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
