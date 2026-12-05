@@ -109,47 +109,8 @@ header {
 }
 
 #tags ul li img {
-  display: none;
-}
-
-#tags ul li::before {
-  content: "";
   width: 24px;
   height: 24px;
-  flex: 0 0 24px;
-  background-color: var(--icon-color);
-  mask: var(--icon) center / contain no-repeat;
-  -webkit-mask: var(--icon) center / contain no-repeat;
-}
-
-#github {
-  --icon: url("../assets/icons/github.svg");
-  --icon-color: var(--gray-200);
-}
-
-#html {
-  --icon: url("../assets/icons/html.svg");
-  --icon-color: var(--red);
-}
-
-#css {
-  --icon: url("../assets/icons/css.svg");
-  --icon-color: var(--blue);
-}
-
-#javascript {
-  --icon: url("../assets/icons/javascript.svg");
-  --icon-color: var(--yellow);
-}
-
-#react {
-  --icon: url("../assets/icons/react.svg");
-  --icon-color: var(--blue);
-}
-
-#nodejs {
-  --icon: url("../assets/icons/nodejs.svg");
-  --icon-color: var(--green);
 }
 
 #caret {
